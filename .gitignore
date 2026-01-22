@@ -1,0 +1,19 @@
+# Build artifacts
+*.exe
+*.o
+*.a
+*.so
+
+# Logs / PIDs
+*.log
+*.pid
+
+# Editor / Office temporary files
+~$*.docx
+*.tmp
+
+# This file appears to be a corrupted/broken docx in this workspace
+s.docx
+
+# OS
+.DS_Store

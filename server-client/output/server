@@ -1,0 +1,60 @@
+amel@kamel:~/Desktop/04_FSM_in_Linux/server-client$ cd /home/kamel/Desktop/04_FSM_in_Linux/server-client
+gcc -pthread server.c -o server.exe
+gcc -pthread client.c -o client.exe
+kamel@kamel:~/Desktop/04_FSM_in_Linux/server-client$ cd /home/kamel/Desktop/04_FSM_in_Linux/server-client
+./server.exe
+[server] listening on 127.0.0.1:12345
+[server] waiting for a client...
+[server] client connected
+[server] press ENTER to send an output byte to the client...
+[server] continuous mode placeholder: setup bit7 enables periodic output, bits0..6 set period in 100ms steps (e.g. 0x8A => 1s)
+[server] received setup byte: 0x0C (12) -> continuous=0 period=1200ms
+[server] received setup byte: 0x8A (138) -> continuous=1 period=1000ms
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] periodic -> sent output: 0x8A (138) (last_setup=0x8A, period=1000ms)
+[server] client disconnected
+^A
+
+

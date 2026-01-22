@@ -1,0 +1,65 @@
+kamel@kamel:~/Desktop/04_FSM_in_Linux/server-client$ cd /home/kamel/Desktop/04_FSM_in_Linux/server-client
+gcc -pthread server.c -o server.exe
+gcc -pthread client.c -o client.exe
+kamel@kamel:~/Desktop/04_FSM_in_Linux/server-client$ cd /home/kamel/Desktop/04_FSM_in_Linux/server-client
+./client.exe
+[client] connected to 127.0.0.1:12345
+[client] enter setup byte (decimal or 0xHH). Type 'q' to quit.
+> s
+[client] invalid input. Examples: 12, 255, 0x2A, q
+> 12
+[client] sent setup byte: 0x0C (12)
+> ```text
+0x8A
+```
+[client] invalid input. Examples: 12, 255, 0x2A, q
+> [client] sent setup byte: 0x8A (138)
+> [client] invalid input. Examples: 12, 255, 0x2A, q
+> [client] received output: 0x8A (138)
+
+[client] invalid input. Examples: 12, 255, 0x2A, q
+> [client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+[client] received output: 0x8A (138)
+^C
+
